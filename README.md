@@ -130,4 +130,5 @@ Run the notebooks in numerical order. Data paths in the main workflow use reposi
 
 - The final notebook saves `cardsecure_calibrated_model.pkl` in the project root when executed.
 - Notebook outputs are retained for review; re-run notebooks in order when reproducing the workflow from a fresh clone.
-- The validation results are exploratory because the test split was used during earlier model and threshold exploration.
+- The test split was inspected during exploratory and baseline analysis, so it should not be presented as an untouched final test estimate.
+- In the tuning notebook, the classification threshold is selected on the validation sample and metrics are reported on that same sample. Treat these as validation diagnostics; an independent holdout set is needed for an unbiased final performance estimate.
